@@ -1,7 +1,6 @@
 The top artificial intelligence master’s degrees will improve your abilities and prepare you for a career in the rapidly expanding area of AI or artificial intelligence. A [Masters in Artificial Intelligence online](https://vignanonline.com/online-mca-degree/computer-science-and-it) will include topics such as robots, machine learning, and big data.
 
 
-
 Masters in Artificial Intelligence Degree: What Is It?
 
 Masters in AI online give in-depth practical and theoretical knowledge in the field of artificial intelligence. Most students enrolled in these programs have a solid foundation in mathematics and computer science. 
